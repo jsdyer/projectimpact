@@ -64,6 +64,21 @@ def check():
                 assert page.locator('#q').bounding_box()['y']<630
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
                 page.screenshot(path=str(screenshots/'mobile.png'))
+                known={r['id'] for r in rows}
+                early=next((n for n in meta['notices'] if n['id'] not in known),None)
+                if early:
+                    page.locator('#q').fill('#'+early['id'])
+                    assert page.locator('#results .entry').count()==0
+                    assert early['id'] in page.locator('#notice .also').inner_text()
+                    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                    page.locator('#notice .also button').click()
+                    assert early['id'] in page.locator('.entry[open]').inner_text()
+                    assert page.locator('#status').evaluate('e=>document.activeElement===e')
+                    page.locator('#q').fill(item['id'])
+                    if not page.locator('.entry').count():
+                        page.locator('#notice .also button').click()
+                        assert item['id'] in page.locator('.entry[open]').inner_text()
+                    page.locator('#reset').click()
                 page.locator('#comments').click()
                 n=meta['notices'][0]
                 page.locator('#region').select_option(n['region'][0])

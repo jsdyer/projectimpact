@@ -1,4 +1,4 @@
-import {prepare, select, projectURL, noticeURL, registry, pipeline, localDay, calendar} from './model.mjs';
+import {prepare, select, otherMatches, projectURL, noticeURL, registry, pipeline, localDay, calendar} from './model.mjs';
 
 const $ = id => document.getElementById(id);
 const number = n => n.toLocaleString('en-CA');
@@ -122,7 +122,26 @@ function render() {
   $('status').textContent=number(found.length)+(found.length===1?' project':' projects')+(comments?' with notices':'');
   $('results').replaceChildren();
   $('notice').replaceChildren();
-  if (!found.length) {
+  const other=comments && found.length ? [] : otherMatches(data,{...filters,comments});
+  if (other.length) {
+    const help=element('div','','also');
+    const title=other.length===1 ? other[0].name+' · #'+other[0].id : number(other.length)+' projects';
+    help.append(element('strong',title));
+    help.append(element('p',comments
+      ? 'Found in the assessment inventory. Check the Registry file for opportunities to participate.'
+      : 'Found only in the separate comment list. The assessment inventory may lag behind.'));
+    if (filters.year || filters.sector || filters.state || filters.month) {
+      help.append(element('p','This match uses only your search and region. Switching clears the other filters.'));
+    }
+    const swap=element('button',comments?'View matching assessments':'View comment dates and notices');
+    swap.type='button';
+    swap.onclick=()=>{
+      switchTo(!comments);
+      $('status').focus();
+    };
+    help.append(swap);
+    $('notice').append(help);
+  } else if (!found.length) {
     const help=element('p','No matches here. Try a broader search or ');
     const swap=element('button',comments?'search all assessments':'search comment notices');
     swap.onclick=()=>switchTo(!comments);

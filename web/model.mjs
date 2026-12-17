@@ -21,7 +21,7 @@ export function prepare(meta, projects) {
   }
   function index(row) {
     row.key = fold([row.name, row.id, row.place, row.sector, row.authority, row.proponent,
-      ...row.region, ...row.region.map(r => meta.regions[r]), ...row.notices.map(n => n.label)].join(' '));
+      ...row.region, ...row.region.map(r => meta.regions[r]), ...row.notices.flatMap(n => [n.name,n.label])].join(' '));
     return row;
   }
   for (const n of meta.notices) {
@@ -35,6 +35,15 @@ export function prepare(meta, projects) {
   });
   const inventory = projects.map(p => index({...p, notices:byProject.get(p.id) || []}));
   return {inventory, comments, byId};
+}
+
+// Search both sources by their shared fields. Never assume a comment-only
+// record satisfies an assessment status, start year or sector filter.
+export function otherMatches(data, {q='',region,comments}) {
+  if (!fold(q)) return [];
+  const rows=comments?data.inventory:data.comments;
+  const matches=select(rows,{q,region,comments:!comments});
+  return comments ? matches : matches.filter(row=>!data.byId.has(row.id));
 }
 
 export function select(rows, filters) {

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {calendar,prepare,select,projectURL,noticeURL,pipeline,localDay} from '../web/model.mjs';
+import {calendar,prepare,select,otherMatches,projectURL,noticeURL,pipeline,localDay} from '../web/model.mjs';
 
 const item={id:'99001',name:'Rebuilding L’étang bridge',place:'Québec',region:['QC','ON'],
   proponent:'Harbour Board',authority:'Transport Canada',start:'2024-09-14',updated:'2025-09-24',
@@ -58,4 +58,21 @@ test('calendar day is unchanged by user timezone, lines fold by byte, titles can
   assert.doesNotMatch(value,/\nBEGIN:ALARM/);
   assert.ok(value.split('\r\n').every(l=>Buffer.byteLength(l)<=75));
   assert.equal(localDay(new Date(2025,1,1,23,59)),'2025-02-01');
+});
+test('a second source can resolve an empty search without inflating the inventory',()=>{
+  const data=prepare(meta,[item,extra]);
+  assert.equal(select(data.inventory,{q:'#99003'}).length,0);
+  assert.deepEqual(otherMatches(data,{q:'#99003',year:'2024'}).map(r=>r.id),['99003']);
+  assert.deepEqual(otherMatches(data,{q:'New work',region:'QC'}).map(r=>r.id),['99003']);
+  assert.equal(otherMatches(data,{q:'New work',region:'ON'}).length,0);
+  assert.equal(otherMatches(data,{q:'bridge'}).length,0);
+  assert.equal(otherMatches(data,{q:'  '}).length,0);
+  assert.deepEqual(otherMatches(data,{q:'wind',comments:true}).map(r=>r.id),['99002']);
+  assert.equal(data.inventory.length,2);
+});
+test('renamed comment-only proposals remain searchable by their other notice title',()=>{
+  const merged=prepare({...meta,notices:[...notices,{...notices[2],document:'5555',name:'Earlier name'}],notice_count:4},[item,extra]);
+  const [hit]=otherMatches(merged,{q:'Earlier name'});
+  assert.equal(hit.id,'99003');
+  assert.equal(hit.notices.length,2);
 });

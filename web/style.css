@@ -115,3 +115,6 @@ footer.wrap{padding:1rem 0 2.8rem}
  .primary{background:white;color:black}
  .entry[open] .primary::after{content:" " attr(href);padding-left:1rem;font-weight:400}
 }
+#notice .also{margin:.6rem 0 1rem;background:var(--mist);border-left:.3rem solid var(--action);padding:.8rem 1rem;overflow-wrap:anywhere}
+#notice .also p{margin:.25rem 0}
+#notice .also button{padding-left:0;text-align:left}
