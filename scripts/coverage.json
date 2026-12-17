@@ -1,0 +1,18 @@
+{
+  "service": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer",
+  "comments": "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA",
+  "layers": [
+    {"number": 0, "status": "Completed", "minimum": 4400},
+    {"number": 1, "status": "In progress", "minimum": 850},
+    {"number": 2, "status": "Terminated", "minimum": 270}
+  ],
+  "maximum_missing_location_fraction": 0.02,
+  "minimum_retained_fraction": 0.99,
+  "regions": {
+    "AB": "Alberta", "BC": "British Columbia", "MB": "Manitoba",
+    "NB": "New Brunswick", "NL": "Newfoundland and Labrador",
+    "NT": "Northwest Territories", "NS": "Nova Scotia", "NU": "Nunavut",
+    "ON": "Ontario", "PE": "Prince Edward Island", "QC": "Quebec",
+    "SK": "Saskatchewan", "YT": "Yukon", "OC": "Outside Canada"
+  }
+}

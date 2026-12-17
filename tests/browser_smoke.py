@@ -1,93 +1,94 @@
-"""Exercise the built starter at a project subpath in Chromium."""
-from functools import partial
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+"""CI browser smoke with actual content and no dependency on upstream sites."""
+import http.server
+import json
+import os
 from pathlib import Path
-import shutil
+from functools import partial
 import tempfile
-import sys
-import threading
+from threading import Thread
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-from build import build
 
 
-class QuietHandler(SimpleHTTPRequestHandler):
+class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
 
 
-def main():
-    screenshots = ROOT / "browser-checks"
+def check():
+    screenshots = ROOT / 'browser-checks'
     screenshots.mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory() as temporary:
-        shutil.copytree(ROOT / "dist", Path(temporary) / "example-tool")
-        example = Path(temporary) / "preset-fixture"
-        example.mkdir()
-        shutil.copytree(ROOT / "web", example / "web")
-        shutil.copytree(ROOT / "examples/common-pages", example / "common-pages")
-        for name in ("tool.json", "README.md"):
-            shutil.copyfile(ROOT / name, example / name)
-        build(example)
-        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=temporary))
-        threading.Thread(target=server.serve_forever, daemon=True).start()
+    meta=json.loads((ROOT / 'dist/data/index.json').read_text())
+    rows=json.loads((ROOT / 'dist/data/projects.json').read_text())
+    item=rows[len(rows)//2]
+    with tempfile.TemporaryDirectory() as temp:
+        (Path(temp)/'projectimpact').symlink_to(ROOT / 'dist', target_is_directory=True)
+        handler=partial(Quiet, directory=temp)
+        server=http.server.ThreadingHTTPServer(('127.0.0.1',0), handler)
+        thread=Thread(target=server.serve_forever,daemon=True)
+        thread.start()
+        url=f'http://127.0.0.1:{server.server_port}/projectimpact/'
         try:
-            with sync_playwright() as p:
-                browser = p.chromium.launch()
-                page = browser.new_page(viewport={"width": 1280, "height": 1000})
-                errors = []
-                page.on("pageerror", lambda error: errors.append(str(error)))
-                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
-                assert page.locator("#input").input_value() == "Halifax\nLangley\nHalifax\nVancouver"
-                assert page.locator("#output").input_value() == "Halifax\nLangley\nVancouver"
-                assert "1 duplicate removed" in page.locator("#status").inner_text()
-                page.locator("#input").fill('<img src=x onerror="alert(1)">\n<img src=x onerror="alert(1)">')
-                assert page.locator("#output").input_value() == '<img src=x onerror="alert(1)">'
-                assert page.locator("img").count() == 0
-                page.locator("#clear").click()
-                assert page.locator("#output").input_value() == ""
-                assert "Paste one item per line" in page.locator("#status").inner_text()
-                page.locator("#sample").click()
-                assert page.locator("#output").input_value() == "Halifax\nLangley\nVancouver"
-                page.screenshot(path=str(screenshots / "desktop.png"), full_page=True)
-                page.set_viewport_size({"width": 390, "height": 844})
-                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
-                assert page.locator("#input").bounding_box()["y"] < 844
-                assert page.locator("#output").input_value() == "Halifax\nLangley\nVancouver"
-                assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
-                page.screenshot(path=str(screenshots / "mobile.png"), full_page=True)
-                page.goto(f"http://127.0.0.1:{server.server_port}/preset-fixture/dist/remove-duplicate-cities/")
-                assert page.locator("#output").input_value() == "Vancouver\nHalifax\nCharlottetown"
-                page.locator("#input").fill("Surrey\nSurrey\nOttawa")
-                assert page.locator("#output").input_value() == "Surrey\nOttawa"
-                page.get_by_role("button", name="Restore example").click()
-                assert page.locator("#output").input_value() == "Vancouver\nHalifax\nCharlottetown"
-                page.goto(f"http://127.0.0.1:{server.server_port}/example-tool/")
-                for mode in ("light", "dark"):
-                    page.emulate_media(color_scheme=mode)
-                    for theme in ("forest", "clay", "orchid", "lagoon", "cobalt"):
-                        ratios = page.evaluate("""theme => {
-                          document.documentElement.dataset.theme = theme;
-                          function luminance(rgb) {
-                            const values = rgb.match(/[0-9]+/g).slice(0,3).map(n => n/255)
-                              .map(c => c <= .04045 ? c/12.92 : ((c+.055)/1.055)**2.4);
-                            return .2126*values[0]+.7152*values[1]+.0722*values[2];
-                          }
-                          return [['body','body'],['#status','section'],['#input','#input'],['#sample','#sample']]
-                            .map(([fg,bg]) => {
-                              const a=luminance(getComputedStyle(document.querySelector(fg)).color);
-                              const b=luminance(getComputedStyle(document.querySelector(bg)).backgroundColor);
-                              return (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
-                            });
-                        }""", theme)
-                        assert min(ratios) >= 4.5, (theme, mode, ratios)
-                assert not errors, errors
+            with sync_playwright() as player:
+                browser=player.chromium.launch(headless=True, executable_path=os.getenv('CHROME_BIN'))
+                page=browser.new_page(viewport={'width':1320, 'height':940})
+                page.set_default_timeout(6000)
+                page.route('**/assets/tool-metrics.js',lambda route: route.fulfill(content_type='application/javascript',body=''))
+                errors=[]
+                page.on('pageerror',lambda error:errors.append(str(error)))
+                page.goto(url)
+                page.wait_for_selector('.entry[open]')
+                assert page.locator('#total').inner_text().replace(',','')==str(meta['count'])
+                page.screenshot(path=str(screenshots/'desktop.png'))
+                page.locator('#next').click()
+                assert page.locator('#position').inner_text().startswith('11')
+                page.locator('#prev').click()
+                page.locator('#q').fill(item['id'])
+                assert item['name'] in page.locator('.entry[open]').inner_text()
+                assert item['id'] in page.locator('.entry[open] .primary').get_attribute('href')
+                page.locator('#q').fill('not-a-match <img src=x onerror=alert()>')
+                assert page.locator('.entry').count()==0 and page.locator('img').count()==0
+                page.locator('#reset').click()
+                page.locator('#region').select_option(item['region'][0])
+                page.locator('#state').select_option(item['status'])
+                page.locator('#year').select_option(item['start'][:4])
+                page.locator('#sector').select_option(item['sector'])
+                assert page.locator('.entry').count()>0
+                page.goto(url+'?id='+item['id'])
+                page.wait_for_selector('.entry[open]')
+                assert item['id'] in page.locator('.entry[open]').inner_text()
+                page.set_viewport_size({'width':390,'height':844})
+                page.goto(url)
+                page.wait_for_selector('#q')
+                assert page.locator('#q').bounding_box()['y']<630
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                page.screenshot(path=str(screenshots/'mobile.png'))
+                page.locator('#comments').click()
+                n=meta['notices'][0]
+                page.locator('#region').select_option(n['region'][0])
+                page.locator('#q').fill(n['id'])
+                assert n['id'] in page.locator('.entry[open]').inner_text()
+                assert page.locator('.entry[open] .document a.primary').first.get_attribute('href').endswith(
+                    '/document/'+n['document']+'?culture=en-CA')
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                page.screenshot(path=str(screenshots/'comments.png'),full_page=True)
+                page.set_viewport_size({'width':320,'height':700})
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                page.locator('#q').fill('clean water')
+                assert 'q=clean%20water' in page.locator('#pipe').get_attribute('href')
+                page.route('**/data/projects.json*',lambda route:route.fulfill(body='[]'))
+                page.goto(url)
+                page.get_by_text('could not be verified',exact=False).wait_for()
+                assert not page.locator('#explore').is_visible()
+                assert not errors,errors
                 browser.close()
-            print("Browser checks passed: project subpath, sample, clear, safe text and mobile layout")
         finally:
             server.shutdown()
+            thread.join()
+            server.server_close()
+    print('Project Impact desktop, mobile, links, filters and integrity fallback passed')
 
 
-if __name__ == "__main__":
-    main()
+if __name__=='__main__':
+    check()

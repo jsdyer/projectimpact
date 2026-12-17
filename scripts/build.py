@@ -93,11 +93,14 @@ def render_page(page, tool, asset_prefix):
         page = page.replace(placeholder, markup if on_coolcode else "")
     if re.search(r"\{\{[A-Z_]+\}\}", page):
         raise ValueError("Unresolved template placeholder in web/index.html")
-    return add_search_metadata(page, tool)
+    return add_search_metadata(page, tool, category="ReferenceApplication")
 
 
 def build(root=ROOT):
     tool = metadata(root)
+    if tool["id"] == "projectimpact":
+        from refresh_data import read_data, validate
+        validate(*read_data(root / "web" / "data"))
     output = root / "dist"
     if output.is_symlink():
         raise ValueError("dist must not be a symlink")

@@ -1,0 +1,600 @@
+{
+  "checked_at": "2026-12-17T07:58:20Z",
+  "count": 6600,
+  "counts": {
+    "In progress": 1173,
+    "Completed": 5079,
+    "Terminated": 348
+  },
+  "latest_update": "2026-09-22",
+  "missing_place": 7,
+  "sha256": "d8d01f591e37f8c87891f51b4a5c53f331e765384fd518f04e30eda847fc135a",
+  "sources": {
+    "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/0/query?where=1%3D1&returnIdsOnly=true&f=json": "c4a3d28f417b423c93d8e4af2480647e88663bdbab14f30c790c376463635a55",
+    "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "d28c557760db63e5885c476c4e68828831531f9075b45b66a02df1a423959ea8",
+    "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&returnIdsOnly=true&f=json": "4dd3771b11ab4d530655040d671777da02eb0805cc329c9d71cd83c1d0622fcc",
+    "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
+    "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
+    "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "0baab5e55974e8262a86697a5c2e2e75026fdd3c835a36deb6dd78bef0c5a92c"
+  },
+  "regions": {
+    "AB": "Alberta",
+    "BC": "British Columbia",
+    "MB": "Manitoba",
+    "NB": "New Brunswick",
+    "NL": "Newfoundland and Labrador",
+    "NT": "Northwest Territories",
+    "NS": "Nova Scotia",
+    "NU": "Nunavut",
+    "ON": "Ontario",
+    "PE": "Prince Edward Island",
+    "QC": "Quebec",
+    "SK": "Saskatchewan",
+    "YT": "Yukon",
+    "OC": "Outside Canada"
+  },
+  "notices": [
+    {
+      "document": "168405",
+      "id": "90541",
+      "name": "Deadman River Crossing 5 Permanent Erosion Mitigation Project",
+      "label": "Environment and Climate Change Canada - Public comments invited",
+      "end": "2026-12-17",
+      "region": [
+        "BC"
+      ]
+    },
+    {
+      "document": "168406",
+      "id": "90541",
+      "name": "Deadman River Crossing 5 Permanent Erosion Mitigation Project",
+      "label": "Fisheries and Oceans Canada - Public comments invited",
+      "end": "2026-12-17",
+      "region": [
+        "BC"
+      ]
+    },
+    {
+      "document": "168408",
+      "id": "90895",
+      "name": "Floating Dock Construction and Installation at Goose Cove SCH",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2026-12-17",
+      "region": [
+        "NL"
+      ]
+    },
+    {
+      "document": "168420",
+      "id": "90883",
+      "name": "Batchewana First Nation Pathway Network Development",
+      "label": "Batchewana First Nation Pathway Network Development",
+      "end": "2026-12-19",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168423",
+      "id": "90899",
+      "name": "Stormwater Pond M Rehabilitation",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2026-12-20",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168429",
+      "id": "90900",
+      "name": "YUL Montreal-Trudeau International Airport – Bombardier - New manufacturing center (expansion)",
+      "label": "Notice of Intent to Make a Determination - Start of Public Comment Period",
+      "end": "2026-12-20",
+      "region": [
+        "QC"
+      ]
+    },
+    {
+      "document": "168434",
+      "id": "90902",
+      "name": "Loon River Industrial Park Grocery Store",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2026-12-20",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168539",
+      "id": "90927",
+      "name": "Replacement of the Valcartier Base Substation (PHL260)",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2026-12-22",
+      "region": [
+        "QC"
+      ]
+    },
+    {
+      "document": "168395",
+      "id": "90891",
+      "name": "New dock installation – 2820 Panorama Drive",
+      "label": "Notice of Intent to Make a Determination - New dock installation - Vancouver Fraser Port Authority and Transport Canada",
+      "end": "2026-12-23",
+      "region": [
+        "BC"
+      ]
+    },
+    {
+      "document": "168433",
+      "id": "90901",
+      "name": "Replacement of Wastewater Treatment Ultraviolet (UV) Disinfection Facility in Metepenagiag, NB",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2026-12-23",
+      "region": [
+        "NS"
+      ]
+    },
+    {
+      "document": "167767",
+      "id": "90739",
+      "name": "Perimeter Fence Repairs at 22 Wing North Bay",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2026-12-24",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168454",
+      "id": "90906",
+      "name": "Repair Building Envelope, Building 108 (B108), 9 Wing Gander",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2026-12-24",
+      "region": [
+        "NL"
+      ]
+    },
+    {
+      "document": "168455",
+      "id": "90907",
+      "name": "Construction of a Child and Family Program Centre – Wasoqopa'q First Nation",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2026-12-24",
+      "region": [
+        "NS"
+      ]
+    },
+    {
+      "document": "168476",
+      "id": "90910",
+      "name": "Tree Clearing Along Airport Approach at Canadian Forces Base (CFB) 22 Wing North Bay, Ontario",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2026-12-25",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168490",
+      "id": "90912",
+      "name": "Pigeon Lake - XPlore UBF Fiber Optic",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2026-12-25",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168497",
+      "id": "90915",
+      "name": "ATCO Cold Lake First Nation Realignment and Reconductoring Phase 1",
+      "label": "ATCO Cold Lake Realignment and Reconductoring Phase 1 Project – Public Comments Invited",
+      "end": "2026-12-26",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168646",
+      "id": "90942",
+      "name": "New Category 2 Training Accommodations Building at 19 Wing Comox, BC",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2026-12-27",
+      "region": [
+        "BC"
+      ]
+    },
+    {
+      "document": "168671",
+      "id": "90945",
+      "name": "2027 IPC Annual Development and Operations Plan - Canadian Forces Base Suffield",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2026-12-28",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168518",
+      "id": "90919",
+      "name": "Compound Bunkhouse Additions",
+      "label": "New project being assessed by Parks Canada – Public comments invited from November 30, 2026 to December 30, 2026",
+      "end": "2026-12-30",
+      "region": [
+        "NS"
+      ]
+    },
+    {
+      "document": "168519",
+      "id": "90920",
+      "name": "J-line Bridge Restoration Project",
+      "label": "New project being assessed by Parks Canada – Public comments invited from November 30, 2026 to December 30, 2026",
+      "end": "2026-12-30",
+      "region": [
+        "NS"
+      ]
+    },
+    {
+      "document": "168526",
+      "id": "90922",
+      "name": "Ahtahkakoop Cree Nation – Community Connectivity Trails Initiative",
+      "label": "Notice of Intent",
+      "end": "2026-12-31",
+      "region": [
+        "SK"
+      ]
+    },
+    {
+      "document": "168528",
+      "id": "90924",
+      "name": "Camp Fortune - Skyline Lodge Demolition and New Lodge Construction",
+      "label": "Notice of Intent to Make a Determination - Start of Public Comment Period",
+      "end": "2026-12-31",
+      "region": [
+        "QC"
+      ]
+    },
+    {
+      "document": "168530",
+      "id": "90925",
+      "name": "Town of Banff 26DP42 Everwild Spa",
+      "label": "New project being assessed by Parks Canada – Public comments invited from December 1, 2026 to December 31, 2026",
+      "end": "2026-12-31",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168553",
+      "id": "90932",
+      "name": "Little Grand Rapids First Nation Nursing Station Project",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period - Indigenous Services Canada",
+      "end": "2027-01-01",
+      "region": [
+        "MB"
+      ]
+    },
+    {
+      "document": "168549",
+      "id": "90929",
+      "name": "Building and Site Upgrades for Grand Falls-Windsor Armoury (Beaumont Hamel Armoury), Corner Brook Armoury (Gallipoli Armoury) and Stephenville Armoury (Cambrai Armoury) – 9 Wing Gander",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2027-01-03",
+      "region": [
+        "NL"
+      ]
+    },
+    {
+      "document": "168758",
+      "id": "90959",
+      "name": "Space Weather Station – Naval Fleet School, Canadian Forces Base Halifax, NS",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2027-01-03",
+      "region": [
+        "NS"
+      ]
+    },
+    {
+      "document": "168542",
+      "id": "90926",
+      "name": "Algonquins of Pikwakanagan First Nation - Landfill Closure and Waste Transfer Station Development",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-04",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168560",
+      "id": "90936",
+      "name": "Makwa Sahgaiehcan First Nation Wîcîhitowin Family Centre",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-06",
+      "region": [
+        "SK"
+      ]
+    },
+    {
+      "document": "168569",
+      "id": "90937",
+      "name": "OS-7133 Authorization to Construct an Extension on an Existing Surface Lease and Drill Two Additional Wells",
+      "label": "OS-7133 Authorization to Construct an Extension on an Existing Surface Lease and Drill Two Additional Wells",
+      "end": "2027-01-06",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168570",
+      "id": "90938",
+      "name": "OS-7003 Authorization to construct and extension to an Existing Surface Lease and Drill Two Additional Wells",
+      "label": "OS-7003 Authorization to construct and extension to an Existing Surface Lease and Drill Two Additional Wells",
+      "end": "2027-01-06",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168573",
+      "id": "90940",
+      "name": "OS-7164 Authorization to Construct an Extension on an Existing Surface Lease and Drill One Additional Well",
+      "label": "OS-7164 Authorization to Construct an Extension on an Existing Surface Lease and Drill One Additional Well",
+      "end": "2027-01-06",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168449",
+      "id": "90905",
+      "name": "Airfield Lighting, Runway Pavement Reconstruction, and Associated Works",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2027-01-07",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168556",
+      "id": "90934",
+      "name": "Demolition of Bridge P-06925 - Papinachois River",
+      "label": "Public Notice",
+      "end": "2027-01-07",
+      "region": [
+        "QC"
+      ]
+    },
+    {
+      "document": "168669",
+      "id": "90943",
+      "name": "YUL Montreal-Trudeau International Airport – Replacement of a section of the perimeter fence",
+      "label": "Notice of Intent to Make a Determination - Start of Public Comment Period",
+      "end": "2027-01-08",
+      "region": [
+        "QC"
+      ]
+    },
+    {
+      "document": "168670",
+      "id": "90944",
+      "name": "Barren Lands First Nation Lagoon Conversion to Landfill",
+      "label": "Notice of Determination for the Barren Lands First Nation Lagoon Conversion to Landfill",
+      "end": "2027-01-08",
+      "region": [
+        "MB"
+      ]
+    },
+    {
+      "document": "168685",
+      "id": "90928",
+      "name": "River's Edge housing project",
+      "label": "River's Edge housing project",
+      "end": "2027-01-08",
+      "region": [
+        "BC"
+      ]
+    },
+    {
+      "document": "168688",
+      "id": "90947",
+      "name": "Fond du Lac Denesuline Nation Sewage Pumping Station Upgrades",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-08",
+      "region": [
+        "SK"
+      ]
+    },
+    {
+      "document": "168689",
+      "id": "90948",
+      "name": "Wood Mountain Lakota First Nation New Firehall",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-08",
+      "region": [
+        "SK"
+      ]
+    },
+    {
+      "document": "168572",
+      "id": "90939",
+      "name": "Chippewas of Georgina Island First Nation - Micro Subdivision Development",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-09",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168683",
+      "id": "90946",
+      "name": "Sandy Lake First Nation - New Landfill Construction & Closure of Old Landfill",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-09",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168700",
+      "id": "90950",
+      "name": "Nekaneet Cree Nation New Subdivision",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-09",
+      "region": [
+        "SK"
+      ]
+    },
+    {
+      "document": "168702",
+      "id": "90952",
+      "name": "Sweetgrass First Nation Community Road Upgrades Road 820",
+      "label": "Notice of Intent to Make a Determination - Start of Public Comment Period",
+      "end": "2027-01-09",
+      "region": [
+        "SK"
+      ]
+    },
+    {
+      "document": "168703",
+      "id": "90953",
+      "name": "Makwa Lake Resort Sub Leases",
+      "label": "Notice of Intent to Make a Determination - Start of Public Comment Period",
+      "end": "2027-01-09",
+      "region": [
+        "SK"
+      ]
+    },
+    {
+      "document": "168696",
+      "id": "90949",
+      "name": "Moose Deer Point First Nation - Micro Subdivision Development",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-10",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168714",
+      "id": "90955",
+      "name": "ATCO Banff Tunnel Mountain Reservoir Service Install",
+      "label": "New project being assessed by Parks Canada – Public comments invited from December 11, 2026 to January 10,2027",
+      "end": "2027-01-10",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168711",
+      "id": "90954",
+      "name": "Barn Demolition - 3540 Ramsayville Road",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-11",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168552",
+      "id": "90931",
+      "name": "Healing Lodge Complex – Bilijk First Nation",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-13",
+      "region": [
+        "NB"
+      ]
+    },
+    {
+      "document": "168734",
+      "id": "90958",
+      "name": "Nekaneet Cree Nation Water Treatment Plant Upgrades",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-14",
+      "region": [
+        "SK"
+      ]
+    },
+    {
+      "document": "168748",
+      "id": "90905",
+      "name": "Airfield Lighting, Runway Pavement Reconstruction, and Associated Works",
+      "label": "Public Comment Period on Intent to Make a Determination - Extended",
+      "end": "2027-01-15",
+      "region": [
+        "ON"
+      ]
+    },
+    {
+      "document": "168767",
+      "id": "90960",
+      "name": "CUZD7 Fox Lake Water Treatment Plant & Peace River Raw Water Intake Project",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-15",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168773",
+      "id": "90962",
+      "name": "Dianne's Lane Roadway Extension and Residential Subdivision Development in We'koqma'q L'nue'kati First Nation, NS",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-15",
+      "region": [
+        "NS"
+      ]
+    },
+    {
+      "document": "168783",
+      "id": "90963",
+      "name": "Demolition work – 430 Canfor Avenue",
+      "label": "Notice of Intent to Make a Determination – Demolition work – 430 Canfor Avenue – Vancouver Fraser Port Authority",
+      "end": "2027-01-15",
+      "region": [
+        "BC"
+      ]
+    },
+    {
+      "document": "168770",
+      "id": "90961",
+      "name": "Sagkeeng First Nation Shoreline Stabilization - Bunn Area",
+      "label": "Sagkeeng First Nation Shoreline Stabilization - Bunn Area",
+      "end": "2027-01-16",
+      "region": [
+        "MB"
+      ]
+    },
+    {
+      "document": "168784",
+      "id": "90964",
+      "name": "Lac La Ronge Indian Band Stanley Mission Roads Upgrade Project",
+      "label": "Notice of Intent to Make a Determination - Start of Public Comment Period",
+      "end": "2027-01-16",
+      "region": [
+        "SK"
+      ]
+    },
+    {
+      "document": "168687",
+      "id": "90513",
+      "name": "Bonaventure Expressway, Section 10: Box girder replacement, paving and repair of structural elements",
+      "label": "Notice of intent - Bonaventure Expressway, Section 10: Box girder replacement, paving and repair of structural elements",
+      "end": "2027-01-20",
+      "region": [
+        "QC"
+      ]
+    },
+    {
+      "document": "153280",
+      "id": "86018",
+      "name": "Weirs rehabilitation in the Lac Saint-Pierre archipelago",
+      "label": "Notice of Intent to Make a Determination-Start of Public Comment Period",
+      "end": "2027-03-31",
+      "region": [
+        "QC"
+      ]
+    }
+  ],
+  "notice_count": 56
+}

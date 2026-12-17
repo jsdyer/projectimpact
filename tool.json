@@ -1,16 +1,39 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "projectimpact",
+  "title": "Project Impact",
+  "description": "Find federal assessments by place, project or proponent and see how to comment on proposals in Canada.",
+  "category": "explorers",
+  "tags": [
+    "impact assessments",
+    "environment",
+    "public comments",
+    "infrastructure",
+    "federal projects",
+    "IAAC",
+    "Canada"
+  ],
+  "icon": "landmark",
+  "url": "/projectimpact/",
+  "source": "https://github.com/jsdyer/projectimpact",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "The Canadian Impact Assessment Registry supplies project records and separate public comment notices.",
+    "probes": [
+      {
+        "label": "Inventory checked",
+        "url": "https://coolcode.ca/projectimpact/data/index.json",
+        "path": [
+          "checked_at"
+        ],
+        "count_at": {
+          "path": [
+            "count"
+          ],
+          "unit": "assessments"
+        }
+      }
+    ]
   }
 }
