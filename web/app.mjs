@@ -1,3 +1,4 @@
+import {shortlistKey,loadShortlist,snapshot,compare} from './shortlist.mjs';
 import {prepare, select, otherMatches, projectURL, noticeURL, registry, pipeline, localDay, calendar} from './model.mjs';
 
 const $ = id => document.getElementById(id);
@@ -27,6 +28,125 @@ function options(id, values, label=val=>val) {
 }
 const regionName = codes => codes.map(r=>meta.regions[r]).join(' · ');
 
+// Keep this visit's changes visible while the visitor searches or reopens the panel.
+let saved=new Map(), fullRows, storageText=null, unavailable=false;
+const checks=new Map();
+
+function setupShortlist() {
+  fullRows=new Map([...data.comments,...data.inventory].map(row=>[row.id,row]));
+  try {
+    storageText=localStorage.getItem(shortlistKey);
+    saved=loadShortlist(storageText);
+  } catch {
+    unavailable=true;
+    $('shelfStatus').textContent='Cannot read the saved list. New selections will last only in this tab.';
+  }
+  for (const [id,previous] of saved) {
+    checks.set(id,{...compare(previous,fullRows,meta.checked_at),previous:previous.checked});
+  }
+  $('shortlist').ontoggle=()=>{
+    if (!$('shortlist').open) return;
+    const next=new Map([...checks].map(([id,{next}])=>[id,next]));
+    if (JSON.stringify([...next.values()])!==JSON.stringify([...saved.values()])) store(next);
+  };
+  showShortlist();
+}
+
+function store(next) {
+  saved=next;
+  if (!unavailable) {
+    try {
+      // Never replace a newer shortlist from another tab with an older comparison.
+      if (localStorage.getItem(shortlistKey)!==storageText) {
+        unavailable=true;
+        $('shelfStatus').textContent='Your shortlist changed in another tab. Reload to see it. Edits here will only last in this tab.';
+        return;
+      }
+      const text=next.size ? JSON.stringify([...next.values()]) : null;
+      if (text===null) localStorage.removeItem(shortlistKey);
+      else localStorage.setItem(shortlistKey,text);
+      storageText=text;
+    } catch {
+      unavailable=true;
+    }
+  }
+  if (unavailable) $('shelfStatus').textContent='Storage unavailable or changed. Edits last only in this tab. Existing saved entries are untouched.';
+}
+
+function toggleSaved(id) {
+  const next=new Map(saved);
+  if (next.has(id)) {
+    next.delete(id);
+    checks.delete(id);
+  } else {
+    const row=snapshot(fullRows.get(id),meta.checked_at);
+    next.set(id,row);
+    checks.set(id,compare(row,fullRows,meta.checked_at));
+  }
+  store(next);
+  showShortlist();
+  for (const button of document.querySelectorAll('.bookmark')) labelButton(button);
+}
+
+function labelButton(button) {
+  const selected=saved.has(button.dataset.id);
+  button.textContent=selected?'Remove from shortlist':'Save to shortlist';
+  button.setAttribute('aria-label',button.textContent+' · #'+button.dataset.id);
+  button.classList.toggle('selected',selected);
+  const parent=button.closest('.entry');
+  if (parent) {
+    parent.querySelector('.pin').hidden=!selected;
+    parent.querySelector('.shelf .hint').textContent=unavailable?'This tab only':'Only in this browser';
+  }
+}
+
+function showShortlist() {
+  const projects=[...checks.values()].sort((a,b)=>b.changes.length-a.changes.length ||
+    (a.next.dates[0]?.end||'z').localeCompare(b.next.dates[0]?.end||'z'));
+  $('savedCount').textContent=number(saved.size);
+  const changes=projects.reduce((n,p)=>n+p.changes.length,0);
+  $('changeCount').textContent=changes ? changes+(changes===1?' notice change':' notice changes') : '';
+  $('comparison').textContent='All regions and months · Registry checked '+date(meta.checked_at)+' UTC.';
+  const list=$('savedRows');
+  list.replaceChildren();
+  for (const {next,changes,stale,absent,previous} of projects) {
+    const card=element('article','','savedCard');
+    const title=element('h3');
+    const href=fullRows.has(next.id)?'?id='+next.id:projectURL(next.id);
+    title.append(link(next.name+' · #'+next.id,href));
+    card.append(title);
+    if (stale) card.append(element('p','The saved check is newer. Keeping dates from '+date(next.checked)+' UTC.','change'));
+    if (absent) card.append(element('p','Missing from both collections. The link above opens the official file.'));
+    if (changes.length) {
+      const then=previous;
+      card.append(element('p','Changes since the '+date(then)+' '+then.slice(11,16)+' UTC snapshot','hint'));
+    }
+    const byDoc=new Map(changes.map(change=>[change.document,change]));
+    for (const {document:doc,end} of next.dates) {
+      const item=byDoc.get(doc);
+      const line=element('p','',item?'change':'');
+      if (item) line.append(element('b',item.type==='new'?'New notice · ':'Date changed from '+date(item.old)+' to '));
+      line.append(date(end)+(end<localDay()?' (passed)':''),' · ',link('Notice #'+doc,noticeURL(doc)));
+      card.append(line);
+    }
+    for (const item of changes.filter(c=>c.type==='missing')) {
+      const line=element('p','','change');
+      line.append(link('Notice #'+item.document,noticeURL(item.document)),' no longer listed. Previous end '+date(item.old)+'. Check the Registry for its status.');
+      card.append(line);
+    }
+    if (!next.dates.length && !absent) card.append(element('p','No listed comment date in this snapshot.','hint'));
+    const remove=element('button','Remove');
+    remove.type='button';
+    remove.setAttribute('aria-label','Remove #'+next.id+' from shortlist');
+    remove.onclick=()=>{
+      toggleSaved(next.id);
+      $('shortlist').querySelector('summary').focus();
+    };
+    card.append(remove);
+    list.append(card);
+  }
+}
+
 function entry(row) {
   const details=element('details','','entry');
   const summary=element('summary');
@@ -34,6 +154,9 @@ function entry(row) {
   const label=comments ? row.notices.length+' notice'+(row.notices.length>1?'s':'') : row.status;
   top.append(element('span',label,comments?'badge comment':'badge '+row.status.split(' ')[0]),
     element('span',regionName(row.region)),element('span','#'+row.id,'serial'));
+  const pin=element('span','Saved','badge pin');
+  pin.hidden=!saved.has(row.id);
+  top.append(pin);
   summary.append(top,element('strong',row.name),
     element('span',comments
       ? 'Listed end '+[...new Set(row.notices.map(n=>date(n.end)))].join(' · ')
@@ -41,6 +164,14 @@ function entry(row) {
   details.append(summary);
   const body=element('div','','body');
   const project = data.byId.get(row.id);
+  const shelf=element('div','','shelf');
+  const bookmark=element('button','','bookmark');
+  bookmark.type='button';
+  bookmark.dataset.id=row.id;
+  labelButton(bookmark);
+  bookmark.onclick=()=>toggleSaved(row.id);
+  shelf.append(bookmark,element('span',unavailable?'This tab only':'Only in this browser','hint'));
+  body.append(shelf);
   if (comments && !project) {
     body.append(element('p','This proposal appears on the comment list only. Its assessment details are in the Registry.'));
   }
@@ -188,6 +319,7 @@ async function load() {
     }
   }
   data=prepare(meta, JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw)));
+  setupShortlist();
   $('capture').textContent='Both sources checked '+date(meta.checked_at)+' at '+meta.checked_at.slice(11,16)+' UTC. '+
     number(meta.count)+' projects in the inventory, including '+meta.missing_place+' without a location description. '+
     meta.notice_count+' notices across '+data.comments.length+' projects on the separate comment list.';

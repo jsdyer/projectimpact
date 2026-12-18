@@ -3,7 +3,7 @@
 [Explore Canadian federal assessments](https://coolcode.ca/projectimpact/) · [Browse public comment dates](https://coolcode.ca/projectimpact/?view=comments)
 
 <!-- coolcode:guide -->
-Search for a community, proponent or Registry ID and use the filters to narrow the results. If a matching proposal appears only in the comment list, follow **View comment dates and notices**. The inventory can lag behind the official file. Open **Comment dates** to check the Registry’s separate notice list, including new proposals and extensions. The calendar file marks the listed day. Check the official notice for the cutoff time and submission instructions.
+Search by community, proponent or Registry ID. Try **Comment dates** for newer proposals. Choose **Save to shortlist** on a project, then open **My shortlist** on a later visit to see new notices, revised dates and missing notices across all regions. Check the official notice for cutoff times. A downloaded calendar reminder keeps the original date.
 <!-- /coolcode:guide -->
 
 ## Reading a record
@@ -13,6 +13,14 @@ Search for a community, proponent or Registry ID and use the filters to narrow t
 - **Comment dates** shows individual notices grouped by project. Different authorities can publish notices for the same project. Extensions and earlier notices stay visible together in the unfiltered view. Filtering by month limits the notices displayed. Always check the latest official notice before taking action.
 - The two collections arrive on different schedules. We match by Registry project ID only. New comment notices can precede inclusion in the inventory. A text or ID search checks both lists using your search and region. Proposals missing from the inventory appear separately, even if the inventory has other matches. In Comment dates, an empty search result also checks for matching assessments. Switching lists clears source-specific filters. Missing notices do not indicate whether the public can participate. The project file links to the official history and documents.
 - Click **Save date** for a local all-day iCalendar reminder on the listed date. This file has no alarm or subscription. A saved reminder cannot track revised dates. Past dates use the browser’s local calendar day to hide the save button.
+
+## Following comment dates
+
+Save an assessment or a notice-only proposal to follow the project by Registry ID. All its notices count, including those outside a month or region filter. Opening **My shortlist** compares the current verified snapshot to the one seen when you last opened the list or saved that project. It sets the next comparison and keeps the changes visible in this tab. Loading a page without opening the list leaves the prior comparison intact.
+
+- A new document number appears as a new notice, even when another notice has the same end date. A changed date on the same document shows the previous and current end.
+- A notice falling off the list does not establish that a proposal was withdrawn or that comments are closed. The saved project remains available even if both collections omit it. A stale snapshot never replaces a newer saved check.
+- The page compares downloaded snapshots. There are no background checks in this browser or email notifications. Reopen the site for the latest available snapshot.
 
 ## Sources and attribution
 
@@ -53,6 +61,6 @@ For an existing Chromium installation, set `CHROME_BIN` to its executable before
 
 ## Linking and privacy
 
-Search locally without an account. No query history or watchlist is saved. The browser fetches the complete snapshot. The CoolCode page uses shared navigation and the standard page counter. Copying a project link includes its public Registry ID. Following the Consultation Watch link passes the displayed subject to that tool. External file and notice links navigate to the Agency’s site.
+Search locally without an account. Search history stays unsaved. Choosing **Save to shortlist** stores the project name and ID, source check time, public document numbers and dates in unencrypted browser storage under `coolcode:projectimpact:shortlist-v1`. Other pages on the same origin can access it. Use **Remove** to delete an entry. A storage failure leaves edits in the tab only. The browser fetches the complete snapshot. The CoolCode page uses shared navigation and the standard page counter. Copying a project link includes its public Registry ID. Following the Consultation Watch link passes the displayed subject to that tool. External file and notice links navigate to the Agency’s site.
 
 Examples for linking from other tools include [a project by ID](https://coolcode.ca/projectimpact/?id=80496), [a place search](https://coolcode.ca/projectimpact/?q=Halifax) and [BC comment notices](https://coolcode.ca/projectimpact/?view=comments&region=BC). Other supported filters include `sector`, `year`, `state`, `sort` and `month` (YYYY-MM).

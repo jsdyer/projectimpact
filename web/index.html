@@ -30,6 +30,16 @@
         <button type="button" id="projects" aria-pressed="true">Assessments <span id="total"></span></button>
         <button type="button" id="comments" aria-pressed="false">Comment dates <span id="noticeTotal"></span></button>
       </div>
+      <details id="shortlist">
+        <summary><span>My shortlist <span id="savedCount">0</span></span><span id="changeCount"></span></summary>
+        <div class="savedBody">
+          <p id="comparison"></p>
+          <p class="hint">Use <b>Save to shortlist</b> on an open project. Opening this list sets the comparison for your next visit. Check the official notices for cutoffs and extensions. No alerts are sent.</p>
+          <div id="savedRows"></div>
+          <p class="hint">This browser stores the selected project names, IDs, notice dates and source check times. Remove a project to erase its entry.</p>
+        </div>
+      </details>
+      <p id="shelfStatus" role="status"></p>
       <p id="scope"></p>
       <div class="filters" role="search" aria-label="Search within this collection">
         <label class="wide"><span id="searchLabel">Project, place, organization or Registry ID</span>

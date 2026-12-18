@@ -90,6 +90,41 @@ def check():
                 page.screenshot(path=str(screenshots/'comments.png'),full_page=True)
                 page.set_viewport_size({'width':320,'height':700})
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                # Saving is explicit. A filtered result still tracks every public notice on the project.
+                key='coolcode:projectimpact:shortlist-v1'
+                read='key => JSON.parse(localStorage.getItem(key))'
+                assert page.evaluate(read,key) is None
+                page.locator('.entry[open] .bookmark').click()
+                saved=page.evaluate(read,key)
+                assert saved[0]['id']==n['id']
+                assert len(saved[0]['dates'])==len([x for x in meta['notices'] if x['id']==n['id']])
+                saved[0]['checked']='2001-02-03T04:05:06Z'
+                saved[0]['dates']=[{'document':n['document'],'end':'2001-04-16'},
+                                   {'document':'999999999','end':'2001-05-03'}]
+                page.evaluate('([key,rows])=>localStorage.setItem(key,JSON.stringify(rows))',[key,saved])
+                page.reload()
+                page.wait_for_selector('#shortlist')
+                assert 'notice changes' in page.locator('#changeCount').inner_text()
+                assert page.evaluate(read,key)==saved
+                page.locator('#shortlist summary').click()
+                page.wait_for_function('key=>JSON.parse(localStorage.getItem(key))[0].checked!=="2001-02-03T04:05:06Z"',arg=key)
+                assert 'Date changed' in page.locator('#savedRows').inner_text()
+                assert 'no longer listed' in page.locator('#savedRows').inner_text()
+                assert '2001' in page.locator('#savedRows').inner_text()
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                page.screenshot(path=str(screenshots/'shortlist.png'))
+                page.reload()
+                page.wait_for_selector('#shortlist')
+                assert page.locator('#changeCount').inner_text()==''
+                if not page.locator('#shortlist').evaluate('e=>e.open'):
+                    page.locator('#shortlist summary').click()
+                page.locator('#savedRows button').click()
+                assert page.evaluate(read,key) is None
+                page.evaluate("() => {Storage.prototype.setItem=()=>{throw new Error('unavailable')}}")
+                page.locator('.entry[open] .bookmark').click()
+                assert page.locator('#savedCount').inner_text()=='1'
+                assert 'this tab' in page.locator('#shelfStatus').inner_text()
+                assert page.evaluate(read,key) is None
                 page.locator('#q').fill('clean water')
                 assert 'q=clean%20water' in page.locator('#pipe').get_attribute('href')
                 page.route('**/data/projects.json*',lambda route:route.fulfill(body='[]'))

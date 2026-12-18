@@ -118,3 +118,21 @@ footer.wrap{padding:1rem 0 2.8rem}
 #notice .also{margin:.6rem 0 1rem;background:var(--mist);border-left:.3rem solid var(--action);padding:.8rem 1rem;overflow-wrap:anywhere}
 #notice .also p{margin:.25rem 0}
 #notice .also button{padding-left:0;text-align:left}
+
+#shortlist{margin:.9rem 0 .65rem;background:var(--mist);border-radius:.65rem;overflow-wrap:anywhere}
+#shortlist summary{color:var(--action);font-weight:700;padding:.68rem .95rem}
+#savedCount,#changeCount:not(:empty){display:inline-block;border-radius:.45rem;font-size:.85rem;padding:.08rem .53rem}
+#savedCount{background:var(--action);color:white;margin-left:.1rem}
+#changeCount:not(:empty){background:#ffd594;color:#533000;margin-left:.48rem}
+.savedBody{padding:0 .95rem .85rem}
+#comparison{font-weight:650}
+#savedRows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:.65rem;margin:.85rem 0}
+.savedCard{background:white;border:1px solid var(--line);border-radius:.55rem;padding:.9rem .9rem .25rem}
+.savedCard h3{font-size:1.04rem;line-height:1.35;margin:0 0 .4rem}
+.savedCard p{margin:.42rem 0;font-variant-numeric:tabular-nums}
+.savedCard button{padding:0}
+.change,#shelfStatus:not(:empty){background:#fff1d5;padding:.45rem .7rem;border-left:.25rem solid #a5600f;color:#61340a}
+.shelf{display:flex;gap:.2rem .6rem;flex-wrap:wrap;align-items:center;margin:0 0 .8rem}
+.bookmark{border:1px solid var(--action);border-radius:.48rem;padding:0 .8rem;text-decoration:none}
+.bookmark.selected,.bookmark:hover{background:var(--mist)}
+@media print{.shelf,.savedCard button{display:none}.savedCard{break-inside:avoid}}
