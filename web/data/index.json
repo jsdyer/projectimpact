@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T16:54:36Z",
+  "checked_at": "2026-12-18T12:45:59Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "0baab5e55974e8262a86697a5c2e2e75026fdd3c835a36deb6dd78bef0c5a92c"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "5b52b7f3f68bb44a837e63aaad47cd6cfacf7967fb64cf44029697645b8c57e4"
   },
   "regions": {
     "AB": "Alberta",
@@ -35,36 +35,6 @@
     "OC": "Outside Canada"
   },
   "notices": [
-    {
-      "document": "168405",
-      "id": "90541",
-      "name": "Deadman River Crossing 5 Permanent Erosion Mitigation Project",
-      "label": "Environment and Climate Change Canada - Public comments invited",
-      "end": "2026-12-17",
-      "region": [
-        "BC"
-      ]
-    },
-    {
-      "document": "168406",
-      "id": "90541",
-      "name": "Deadman River Crossing 5 Permanent Erosion Mitigation Project",
-      "label": "Fisheries and Oceans Canada - Public comments invited",
-      "end": "2026-12-17",
-      "region": [
-        "BC"
-      ]
-    },
-    {
-      "document": "168408",
-      "id": "90895",
-      "name": "Floating Dock Construction and Installation at Goose Cove SCH",
-      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
-      "end": "2026-12-17",
-      "region": [
-        "NL"
-      ]
-    },
     {
       "document": "168420",
       "id": "90883",
@@ -596,5 +566,5 @@
       ]
     }
   ],
-  "notice_count": 56
+  "notice_count": 53
 }
