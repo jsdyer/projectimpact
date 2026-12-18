@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T12:45:59Z",
+  "checked_at": "2026-12-18T16:28:45Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "5b52b7f3f68bb44a837e63aaad47cd6cfacf7967fb64cf44029697645b8c57e4"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "4cbf89d6cca327c213c8f44deaf5e5d559b8ff4937041c44314f70be7c6e683a"
   },
   "regions": {
     "AB": "Alberta",
@@ -173,6 +173,16 @@
       "end": "2026-12-27",
       "region": [
         "BC"
+      ]
+    },
+    {
+      "document": "168791",
+      "id": "90965",
+      "name": "Energy efficiency services market – Montreal Canadian Forces Base (CFB)",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2026-12-27",
+      "region": [
+        "QC"
       ]
     },
     {
@@ -566,5 +576,5 @@
       ]
     }
   ],
-  "notice_count": 53
+  "notice_count": 54
 }
