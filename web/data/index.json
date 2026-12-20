@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T12:49:49Z",
+  "checked_at": "2026-12-20T15:48:17Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "26e8917b65199cdfe1a51301daa53802db113a81b1a6790f922e7a2149c117e0"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "910927a21fa1f71edc8cbc3746bc0f997e827c9ab79c9b667687313cc6eed745"
   },
   "regions": {
     "AB": "Alberta",
@@ -35,16 +35,6 @@
     "OC": "Outside Canada"
   },
   "notices": [
-    {
-      "document": "168420",
-      "id": "90883",
-      "name": "Batchewana First Nation Pathway Network Development",
-      "label": "Batchewana First Nation Pathway Network Development",
-      "end": "2026-12-19",
-      "region": [
-        "ON"
-      ]
-    },
     {
       "document": "168423",
       "id": "90899",
@@ -606,5 +596,5 @@
       ]
     }
   ],
-  "notice_count": 57
+  "notice_count": 56
 }
