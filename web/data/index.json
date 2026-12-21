@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T15:48:17Z",
+  "checked_at": "2026-12-21T12:46:10Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "910927a21fa1f71edc8cbc3746bc0f997e827c9ab79c9b667687313cc6eed745"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "0f003430a97129b3bf510057221dce44b96087e52366d858e436562b70c5565a"
   },
   "regions": {
     "AB": "Alberta",
@@ -35,36 +35,6 @@
     "OC": "Outside Canada"
   },
   "notices": [
-    {
-      "document": "168423",
-      "id": "90899",
-      "name": "Stormwater Pond M Rehabilitation",
-      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
-      "end": "2026-12-20",
-      "region": [
-        "AB"
-      ]
-    },
-    {
-      "document": "168429",
-      "id": "90900",
-      "name": "YUL Montreal-Trudeau International Airport – Bombardier - New manufacturing center (expansion)",
-      "label": "Notice of Intent to Make a Determination - Start of Public Comment Period",
-      "end": "2026-12-20",
-      "region": [
-        "QC"
-      ]
-    },
-    {
-      "document": "168434",
-      "id": "90902",
-      "name": "Loon River Industrial Park Grocery Store",
-      "label": "Public Comment Period on Intent to Make a Determination",
-      "end": "2026-12-20",
-      "region": [
-        "AB"
-      ]
-    },
     {
       "document": "168539",
       "id": "90927",
@@ -596,5 +566,5 @@
       ]
     }
   ],
-  "notice_count": 56
+  "notice_count": 53
 }
