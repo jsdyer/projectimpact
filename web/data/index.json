@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T12:45:26Z",
+  "checked_at": "2026-12-22T17:39:36Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "8981f04cced763a503344499a9b751cfb0b8727a371704a609c1a44c6032aa41"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "568b39f6bd33782b5758f11b5cf233d2721d3e87a8e097744d3208793c2b1393"
   },
   "regions": {
     "AB": "Alberta",
@@ -446,6 +446,16 @@
       ]
     },
     {
+      "document": "168820",
+      "id": "89805",
+      "name": "Hangar 4 (B260), Hangar 5 (B259), Hangar 6 (B258), Hangar 7 (B251), Hangar 8 (B250) and Hangar 12 (B249) Roof Replacements, Canadian Forces Base (CFB) 5 Wing Goose Bay",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2027-01-10",
+      "region": [
+        "NL"
+      ]
+    },
+    {
       "document": "168711",
       "id": "90954",
       "name": "Barn Demolition - 3540 Ramsayville Road",
@@ -586,5 +596,5 @@
       ]
     }
   ],
-  "notice_count": 55
+  "notice_count": 56
 }
