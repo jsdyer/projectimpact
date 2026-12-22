@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T19:55:55Z",
+  "checked_at": "2026-12-22T12:45:26Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "1826794385956ecbe0c7af79a8d36a0a8bb9e7432769fde16bb3e54188b93e9a"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "8981f04cced763a503344499a9b751cfb0b8727a371704a609c1a44c6032aa41"
   },
   "regions": {
     "AB": "Alberta",
@@ -566,6 +566,16 @@
       ]
     },
     {
+      "document": "168818",
+      "id": "90971",
+      "name": "Facility Expansion for Increased Glycol Recycling and De-Icing Truck Loading Capacity",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-22",
+      "region": [
+        "AB"
+      ]
+    },
+    {
       "document": "153280",
       "id": "86018",
       "name": "Weirs rehabilitation in the Lac Saint-Pierre archipelago",
@@ -576,5 +586,5 @@
       ]
     }
   ],
-  "notice_count": 54
+  "notice_count": 55
 }
