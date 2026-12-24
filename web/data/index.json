@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T12:46:38Z",
+  "checked_at": "2026-12-24T17:25:47Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "c3db60f7adbbce349b6d0d2bdd8422464b1541eed1703da458d0c88d89f896dd"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "de3f96850efd14a9c0c79bb0b59440323d5f596edb6ea3a3b39fe28e951a1bd9"
   },
   "regions": {
     "AB": "Alberta",
@@ -627,6 +627,26 @@
       ]
     },
     {
+      "document": "168852",
+      "id": "90980",
+      "name": "Construction and installation of 2 biomedical waste incineration units in Benin",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-23",
+      "region": [
+        "OC"
+      ]
+    },
+    {
+      "document": "168856",
+      "id": "90981",
+      "name": "CUAZ6 - O'Chiese First Nation I Road Realignment",
+      "label": "CUAZ6 - O'Chiese First Nation I Road Realignment",
+      "end": "2027-01-24",
+      "region": [
+        "AB"
+      ]
+    },
+    {
       "document": "153280",
       "id": "86018",
       "name": "Weirs rehabilitation in the Lac Saint-Pierre archipelago",
@@ -637,5 +657,5 @@
       ]
     }
   ],
-  "notice_count": 60
+  "notice_count": 62
 }
