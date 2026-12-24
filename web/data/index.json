@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T00:48:46Z",
+  "checked_at": "2026-12-24T12:46:38Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "ba6afea1c4148ec34735d4e64365325d94f6f26193f05656e98e6d37fb3821cc"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "c3db60f7adbbce349b6d0d2bdd8422464b1541eed1703da458d0c88d89f896dd"
   },
   "regions": {
     "AB": "Alberta",
@@ -35,26 +35,6 @@
     "OC": "Outside Canada"
   },
   "notices": [
-    {
-      "document": "168395",
-      "id": "90891",
-      "name": "New dock installation – 2820 Panorama Drive",
-      "label": "Notice of Intent to Make a Determination - New dock installation - Vancouver Fraser Port Authority and Transport Canada",
-      "end": "2026-12-23",
-      "region": [
-        "BC"
-      ]
-    },
-    {
-      "document": "168433",
-      "id": "90901",
-      "name": "Replacement of Wastewater Treatment Ultraviolet (UV) Disinfection Facility in Metepenagiag, NB",
-      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
-      "end": "2026-12-23",
-      "region": [
-        "NS"
-      ]
-    },
     {
       "document": "167767",
       "id": "90739",
@@ -657,5 +637,5 @@
       ]
     }
   ],
-  "notice_count": 62
+  "notice_count": 60
 }
