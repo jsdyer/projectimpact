@@ -136,3 +136,5 @@ footer.wrap{padding:1rem 0 2.8rem}
 .bookmark{border:1px solid var(--action);border-radius:.48rem;padding:0 .8rem;text-decoration:none}
 .bookmark.selected,.bookmark:hover{background:var(--mist)}
 @media print{.shelf,.savedCard button{display:none}.savedCard{break-inside:avoid}}
+
+.hero .milestones{display:inline-block;max-width:36em;border-bottom:1px solid #a6f4df;text-decoration:none;font-weight:720;margin:.3rem 0}.hero .milestones:hover{text-decoration:underline}

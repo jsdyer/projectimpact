@@ -1,7 +1,7 @@
 {
   "id": "projectimpact",
   "title": "Project Impact",
-  "description": "Find federal assessments by place, project or proponent and see how to comment on proposals in Canada.",
+  "description": "Find Canadian federal assessments and public comment deadlines. Follow major projects from referral to construction with dated evidence.",
   "category": "explorers",
   "tags": [
     "impact assessments",
@@ -10,7 +10,12 @@
     "infrastructure",
     "federal projects",
     "IAAC",
-    "Canada"
+    "Canada",
+    "Major Projects Office",
+    "nation building",
+    "construction",
+    "investment decisions",
+    "national interest"
   ],
   "icon": "landmark",
   "url": "/projectimpact/",
@@ -19,7 +24,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "The Canadian Impact Assessment Registry supplies project records and separate public comment notices.",
+    "detail": "The Impact Assessment Registry supplies assessments and comment notices. Major Projects Office profiles and dated announcements support separate milestone histories.",
     "probes": [
       {
         "label": "Inventory checked",
@@ -33,7 +38,22 @@
           ],
           "unit": "assessments"
         }
+      },
+      {
+        "label": "Major projects checked",
+        "url": "https://coolcode.ca/projectimpact/data/milestones/status.json",
+        "path": [
+          "checked_at"
+        ],
+        "count_at": {
+          "path": [
+            "count"
+          ],
+          "unit": "projects"
+        },
+        "precision": "minute"
       }
-    ]
+    ],
+    "cadence": "Daily assessment checks. Weekly major project checks."
   }
 }

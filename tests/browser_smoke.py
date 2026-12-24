@@ -37,6 +37,9 @@ def check():
                 page.route('**/assets/tool-metrics.js',lambda route: route.fulfill(content_type='application/javascript',body=''))
                 errors=[]
                 page.on('pageerror',lambda error:errors.append(str(error)))
+                from browser_milestones import exercise
+                exercise(page,url)
+                page.set_viewport_size({'width':1320,'height':940})
                 page.goto(url)
                 page.wait_for_selector('.entry[open]')
                 assert page.locator('#total').inner_text().replace(',','')==str(meta['count'])

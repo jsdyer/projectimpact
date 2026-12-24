@@ -131,6 +131,17 @@ def build(root=ROOT):
                           url=f'{tool["url"]}{entry["slug"]}/')
             body = render_page(definition.read_text(encoding="utf-8"), preset, "../")
             (directory / "index.html").write_text(body, encoding="utf-8")
+        if tool["id"] == "projectimpact" and (stage / "data/milestones/status.json").is_file():
+            from milestones import check
+            directory = stage / "data/milestones"
+            newest = check(directory)["editions"][-1]["file"]
+            reviewed = json.loads((directory / newest).read_text())["projects"]
+            pairs = [[record["registry"]["id"], key] for key,record in reviewed.items() if "registry" in record]
+            module = stage / "app.mjs"
+            marker = 'const milestones = new Map();'
+            if module.read_text().count(marker) != 1:
+                raise ValueError('Missing milestone crosswalk')
+            module.write_text(module.read_text().replace(marker, 'const milestones = new Map(' + json.dumps(pairs) + ');'))
         if is_coolcode(tool):
             finish_navigation(stage)
         (stage / ".nojekyll").touch()

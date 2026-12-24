@@ -8,6 +8,7 @@ const month = new Intl.DateTimeFormat('en-CA', {month:'long', year:'numeric', ti
 const date = day => format.format(new Date(day));
 const pageSize = 10;
 const controls = ['q','region','sector','state','sort','year','month'];
+const milestones = new Map();
 const params = new URLSearchParams(location.search);
 let comments = params.get('view') === 'comments';
 let page=0, meta, data;
@@ -208,6 +209,8 @@ function entry(row) {
   }
   const actions=element('div','','actions');
   actions.append(link('Registry file →', projectURL(row.id),comments?'secondary':'primary'));
+  const projectKey=milestones.get(row.id);
+  if (projectKey) actions.append(link('See MPO milestones →','./milestones/#project='+projectKey,'secondary'));
   const deep = new URL('./', location.href);
   deep.searchParams.set('id',row.id);
   if (comments) deep.searchParams.set('view','comments');

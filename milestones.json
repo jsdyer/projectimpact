@@ -1,0 +1,397 @@
+{
+  "directory": "https://www.canada.ca/en/privy-council/major-projects-office/projects/national.html",
+  "announcements": "https://www.canada.ca/en/privy-council/major-projects-office/news.html",
+  "minimum": 17,
+  "default": "contrecoeur",
+  "projects": {
+    "aesc": {
+      "referral": "2026-03-12",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-08-15",
+          "planning",
+          "Two Indigenous governments announced agreement on a proposed corridor."
+        ]
+      ]
+    },
+    "contrecoeur": {
+      "referral": "2025-09-11",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2025-10-09",
+          "preparation",
+          "Port of Montréal began preparatory work."
+        ],
+        [
+          "2025-10-16",
+          "approval",
+          "Fisheries and Oceans Canada authorized habitat offset work under the Fisheries Act."
+        ],
+        [
+          "2026-04-06",
+          "funding",
+          "The port and Canada Infrastructure Bank finalized financing details."
+        ],
+        [
+          "2026-04-09",
+          "construction",
+          "The federal government announced the start of terminal construction."
+        ],
+        [
+          "2026-08-14",
+          "construction",
+          "The port authority confirmed in-water construction had begun.",
+          "https://www.port-montreal.com/en/the-port-of-montreal/news/news/press-release/start-in-water-work"
+        ]
+      ],
+      "registry": "80116",
+      "forecasts": [
+        [
+          "2027",
+          "Dredging expected to begin."
+        ]
+      ]
+    },
+    "crawford": {
+      "referral": "2025-11-13",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-03-03",
+          "assessment",
+          "The Impact Assessment Agency began the impact assessment phase."
+        ]
+      ],
+      "registry": "83857"
+    },
+    "darlington": {
+      "referral": "2025-09-11",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2007-05-17",
+          "assessment",
+          "The archived assessment covers the Darlington new nuclear site.",
+          "https://iaac-aeic.gc.ca/archives/evaluations/29525/details-eng_pid%3D29525.html"
+        ],
+        [
+          "2025-04-04",
+          "approval",
+          "The regulator licensed construction of the first small modular reactor."
+        ],
+        [
+          "2025-05-08",
+          "approval",
+          "Ontario authorized the first unit to proceed.",
+          "https://www.opg.com/news-resources/newsroom/story/opg-ready-to-begin-building-north-americas-first-small-modular-reactor/"
+        ],
+        [
+          "2026-04",
+          "construction",
+          "OPG installed the first unit’s nuclear foundation during April.",
+          "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/"
+        ],
+        [
+          "2026-06-23",
+          "funding",
+          "The federal and Ontario governments announced a First Nations loan guarantee."
+        ]
+      ],
+      "forecasts": [
+        [
+          "2030",
+          "First unit expected to enter service by year end.",
+          "https://www.opg.com/news-resources/newsroom/story/opg-ready-to-begin-building-north-americas-first-small-modular-reactor/"
+        ]
+      ]
+    },
+    "geo": {
+      "referral": "2026-06-24",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-04-10",
+          "assessment",
+          "The Agency and nuclear regulator published draft impact statement guidance."
+        ],
+        [
+          "2026-05-10",
+          "assessment",
+          "Public consultation on the draft guidelines closed."
+        ],
+        [
+          "2026-07",
+          "planning",
+          "Consultation began on a possible national interest listing."
+        ]
+      ],
+      "registry": "88774"
+    },
+    "grays-bay": {
+      "referral": "2026-03-12",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-03-01",
+          "assessment",
+          "The proponent submitted the impact statement to the Nunavut Impact Review Board."
+        ],
+        [
+          "2026-05-20",
+          "funding",
+          "Canada announced up to $50 million for planning and preconstruction."
+        ],
+        [
+          "2026-06-24",
+          "planning",
+          "Canada began considering a national interest listing."
+        ]
+      ]
+    },
+    "ksi-lisims": {
+      "referral": "2025-11-13",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2025-09-15",
+          "approval",
+          "A federal decision statement and provincial environmental certificate were issued."
+        ],
+        [
+          "2026-01-20",
+          "planning",
+          "BC Hydro and the project signed a memorandum on potential power supply."
+        ],
+        [
+          "2026-07-29",
+          "agreement",
+          "The proponent signed a binding agreement with Uniper."
+        ],
+        [
+          "2026-09-15",
+          "agreement",
+          "The project announced a preliminary agreement with Santos."
+        ]
+      ],
+      "registry": "82797",
+      "forecasts": [
+        [
+          "2032",
+          "First deliveries to Uniper expected."
+        ]
+      ]
+    },
+    "lng-canada": {
+      "referral": "2025-09-11",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-05-14",
+          "agreement",
+          "Canada, B.C. and LNG Canada reached a project agreement."
+        ],
+        [
+          "2026-09-29",
+          "investment",
+          "LNG Canada announced a final investment decision for Phase 2."
+        ]
+      ],
+      "registry": "80038",
+      "scope": "The Registry file concerns the underlying export terminal. Its status does not establish a Phase 2 decision."
+    },
+    "mackenzie": {
+      "referral": "2026-03-12",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-11-05",
+          "funding",
+          "The federal budget proposed construction funding."
+        ],
+        [
+          "2026-11-25",
+          "agreement",
+          "Indigenous governments, Canada and the territory signed a co-leadership framework."
+        ],
+        [
+          "2026-11-27",
+          "listing",
+          "Canada announced a national interest listing under the Building Canada Act."
+        ]
+      ],
+      "forecasts": [
+        [
+          "2027",
+          "Early works targeted for midyear, including the Great Bear River Bridge."
+        ],
+        [
+          "2032",
+          "Target for completion and entry into service."
+        ]
+      ]
+    },
+    "mcilvenna": {
+      "referral": "2025-09-11",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2022",
+          "approval",
+          "Saskatchewan approved the provincial assessment."
+        ],
+        [
+          "2026-02-19",
+          "construction",
+          "The proponent reported about 88% complete as of January 31. The timetable at that point targeted mid-2026 for commercial production."
+        ],
+        [
+          "2026-04-14",
+          "agreement",
+          "Eldorado Gold completed the acquisition of Foran Mining."
+        ],
+        [
+          "2026-06",
+          "production",
+          "First copper concentrate produced. Full commercial operations are a separate milestone."
+        ],
+        [
+          "2026-07",
+          "production",
+          "First zinc concentrate produced."
+        ]
+      ],
+      "registry": "85818",
+      "forecasts": [
+        [
+          "2026",
+          "Earlier target in the February update — midyear commercial production."
+        ],
+        [
+          "2026",
+          "Late fourth quarter target for commercial production.",
+          "https://www.eldoradogold.com/sites/eldorado-gold/files/2026-12/ELD%20Investor%20Presentation_Dec%202026%20-%20updated%20MRMR.pdf#page=16"
+        ]
+      ]
+    },
+    "nctl": {
+      "referral": "2025-11-13",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-07-02",
+          "agreement",
+          "Canada and B.C. signed a cooperation agreement covering this transmission corridor."
+        ],
+        [
+          "2026-09-03",
+          "construction",
+          "Governments announced the start of Phase 1 construction."
+        ]
+      ]
+    },
+    "northcliff": {
+      "referral": "2025-11-13",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2017",
+          "approval",
+          "The federal government approved the mine following an environmental assessment."
+        ],
+        [
+          "2025-08-07",
+          "funding",
+          "Natural Resources Canada announced $8.2 million in support."
+        ]
+      ],
+      "registry": "63169"
+    },
+    "nouveau-monde": {
+      "referral": "2025-11-13",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-03-17",
+          "funding",
+          "Canada Infrastructure Bank and Export Development Canada signed a project financing agreement."
+        ],
+        [
+          "2026-05-19",
+          "construction",
+          "The Prime Minister announced the start of mine construction."
+        ]
+      ]
+    },
+    "nukkiksautiit": {
+      "referral": "2025-11-13",
+      "verified": "2026-12-24",
+      "events": []
+    },
+    "red-chris": {
+      "referral": "2025-09-11",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-03-03",
+          "funding",
+          "Conditional support was announced for related transmission upgrades."
+        ],
+        [
+          "2026-07-02",
+          "funding",
+          "The Canada and B.C. agreement included investment in the mine expansion."
+        ]
+      ]
+    },
+    "roberts-bank": {
+      "referral": "2026-07-16",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2023-04-20",
+          "approval",
+          "Canada approved the terminal subject to conditions."
+        ],
+        [
+          "2026-08-28",
+          "planning",
+          "Canada published notice of a potential listing."
+        ],
+        [
+          "2026-10-30",
+          "listing",
+          "Canada announced a national interest listing under the Building Canada Act."
+        ]
+      ],
+      "registry": "80054"
+    },
+    "taltson": {
+      "referral": "2026-03-12",
+      "verified": "2026-12-24",
+      "events": []
+    },
+    "west": {
+      "referral": "2026-07-02",
+      "verified": "2026-12-24",
+      "events": [
+        [
+          "2026-08-01",
+          "planning",
+          "Canada published notice of a potential listing."
+        ],
+        [
+          "2026-10-01",
+          "listing",
+          "Canada announced a national interest listing under the Building Canada Act."
+        ]
+      ]
+    },
+    "whitehorse": {
+      "referral": "2026-11-26",
+      "verified": "2026-12-24",
+      "events": []
+    }
+  }
+}

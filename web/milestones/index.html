@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Trace Canadian Major Projects Office referrals, assessments, construction, investment and production milestones with dated evidence.">
+<link rel="canonical" href="https://coolcode.ca/projectimpact/milestones/">
+<link rel="icon" type="image/svg+xml" href="../mark.svg">
+<title>Which Canadian major projects have started construction? · Project Impact</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#filters">Skip to project filters</a>
+<header>
+<nav><a href="../">← Project Impact</a><a href="https://www.canada.ca/en/privy-council/major-projects-office/projects/national.html">Federal project directory ↗</a></nav>
+<div class="mast">
+<div><p class="kicker">Canada &nbsp; / &nbsp; Major Projects Office</p><h1>Which projects broke ground?</h1>
+<p>Follow referrals, funding and construction one dated source at a time.</p>
+<p data-coolcode-commitments><small>No CoolCode account · No ads · <a href="/about/#our-commitments">How CoolCode works</a></small></p></div>
+<div id="score"></div></div>
+</header>
+<main>
+<p id="loading" role="status">Loading reviewed milestones…</p>
+<noscript>JavaScript is required to filter the archive. The official list is linked above.</noscript>
+<div hidden id="app">
+<section id="filters">
+<div class="line"><label>Saved edition <select id="edition"></select></label><label>Last event month <input id="until" type="month"></label><button id="now">Through capture</button><button id="share">Copy link</button><output id="message"></output></div>
+<div class="line"><label>Search projects <input type="search" id="q" placeholder="Place, proponent or record"></label><label>Sector <select id="sector"></select></label>
+<label>Evidence <select id="kind"><option value="">All referred projects</option><option value="construction">Construction documented</option><option value="investment">Final investment decision</option><option value="listing">National interest listing</option><option value="production">Initial production</option><option value="registry">Linked assessment file</option><option value="forecast">Forecast to follow</option><option value="review">New evidence to review</option></select></label>
+<button id="clear">Reset filters</button></div>
+</section>
+<p class="intro" id="readout" role="status"></p>
+<div class="quick"><span>Try a case</span><button data-pick="contrecoeur">Port expansion</button><button data-pick="mcilvenna">Mine forecasts</button><button data-pick="mackenzie">Highway timeline</button></div>
+<div id="work">
+<section id="choices"><h2>Evidence by project</h2><p>Choose a row for the underlying dates. A dash means no reviewed entry here. A project can have a decision or construction record before referral.</p>
+<div id="cols" class="grid" aria-hidden="true"><b>Project</b><abbr title="Referral">Ref.</abbr><abbr title="Final investment decision">FID</abbr><abbr title="Construction evidence">Build</abbr><abbr title="Commercial operation">Open</abbr></div>
+<div id="matrix"></div>
+<p class="caption">Ref. = referral. FID = final investment decision. Build = physical construction evidence. Open = commercial operation. Initial production is shown separately.</p>
+</section>
+<section id="detail" tabindex="-1"><p class="kicker" id="location"></p><h2 id="name"></h2><p id="proponent"></p><a id="source">Read the MPO profile ↗</a>
+<p id="review"></p>
+<div id="highlights"></div>
+<div class="line"><h3>Reviewed events</h3><button id="csv">Download CSV</button></div>
+<ol id="events"></ol><div id="planned"></div><div id="registry"></div><a href="#filters">↑ Back to filters</a>
+</section>
+</div>
+<details><summary id="historyLabel">Compare saved editions</summary><div id="history"></div></details>
+<details><summary id="newsTitle">Government announcements</summary><label>Search dated announcements <input id="newsFind" type="search" placeholder="Try Mackenzie"></label><div id="news"></div></details>
+<details open><summary>What the timeline can establish</summary>
+<p id="saved"></p>
+<p>Each row represents a project in the selected Major Projects Office directory. The announcement archive also includes strategies, backgrounders and broader economic policy. A referral, national interest listing, environmental decision or budget commitment alone does not establish construction.</p>
+<p>The month filter replays documented event dates. The remaining project information belongs to the chosen edition. This is a retrospective view, not a reconstruction of what was known on a past date. A year-only event enters the comparison in December. A missing construction entry may mean the evidence has yet to be reviewed.</p>
+<p>Profiles and announcements are checked weekly. Changes flag a review. Manually verified milestones and forecasts retain their own sources. A target may have changed since its source was published. Registry assessments can have narrower scope than the entire project. A completed assessment does not mean the project has opened.</p>
+<p><a href="https://www.canada.ca/en/privy-council/major-projects-office/news.html">Major Projects Office news</a> · <a href="../data/milestones/status.json">Archive index</a> · <a href="https://github.com/jsdyer/projectimpact/blob/main/milestones.json">Reviewed project links</a> · <a href="/report/?tool=projectimpact">Report an issue</a></p>
+<p>Compiled from federal project profiles, public announcements, proponent updates and the Canadian Impact Assessment Registry. Registry data contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Independent of the publishers. Searches and exports run locally. Shared links contain the project, edition and month only.</p>
+</details>
+</div>
+</main>
+</body></html>
