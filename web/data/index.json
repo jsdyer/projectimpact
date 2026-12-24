@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T17:39:36Z",
+  "checked_at": "2026-12-24T00:48:46Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "568b39f6bd33782b5758f11b5cf233d2721d3e87a8e097744d3208793c2b1393"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "ba6afea1c4148ec34735d4e64365325d94f6f26193f05656e98e6d37fb3821cc"
   },
   "regions": {
     "AB": "Alberta",
@@ -35,16 +35,6 @@
     "OC": "Outside Canada"
   },
   "notices": [
-    {
-      "document": "168539",
-      "id": "90927",
-      "name": "Replacement of the Valcartier Base Substation (PHL260)",
-      "label": "Public Comment Period on Intent to Make a Determination",
-      "end": "2026-12-22",
-      "region": [
-        "QC"
-      ]
-    },
     {
       "document": "168395",
       "id": "90891",
@@ -456,6 +446,16 @@
       ]
     },
     {
+      "document": "167222",
+      "id": "90645",
+      "name": "Radio Observatory – 5762 Akins Road",
+      "label": "Public Comment Period on Intent to Make a Determination",
+      "end": "2027-01-11",
+      "region": [
+        "ON"
+      ]
+    },
+    {
       "document": "168711",
       "id": "90954",
       "name": "Barn Demolition - 3540 Ramsayville Road",
@@ -566,6 +566,37 @@
       ]
     },
     {
+      "document": "168822",
+      "id": "90972",
+      "name": "OS-7279 Authorization to Construct and Operate a Surface Lease for an access road, a multiwell oil pad and a log deck",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period - Indian Oil and Gas Canada",
+      "end": "2027-01-21",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168824",
+      "id": "90973",
+      "name": "OS-7280 Authorization to Construct and Operate a Surface Lease for an access road and a multiwell oil pad",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period - Indian Oil and Gas Canada",
+      "end": "2027-01-21",
+      "region": [
+        "AB"
+      ]
+    },
+    {
+      "document": "168826",
+      "id": "90974",
+      "name": "Socio-Economic Development of Vulnerable Populations in the Sahel",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-21",
+      "region": [
+        "BC",
+        "OC"
+      ]
+    },
+    {
       "document": "168813",
       "id": "90970",
       "name": "New Conveyor System for Unloading Gypsum at Berths 71 and 72 of the Port of Montreal, Montreal, Quebec",
@@ -586,6 +617,36 @@
       ]
     },
     {
+      "document": "168833",
+      "id": "90976",
+      "name": "Culvert Replacement at KM 99.9, Highway 93S",
+      "label": "New project being assessed by Parks Canada – Public comments invited from December 23, 2026 to January 22, 2027",
+      "end": "2027-01-22",
+      "region": [
+        "BC"
+      ]
+    },
+    {
+      "document": "168850",
+      "id": "90979",
+      "name": "Pavement Rehabilitation and Roadside Improvements, Highway 93S – km 88 to km 102 and KM 47, Kootenay National Park",
+      "label": "New project being assessed by Parks Canada – Public comments invited from December 23, 2026 to January 22, 2027",
+      "end": "2027-01-22",
+      "region": [
+        "BC"
+      ]
+    },
+    {
+      "document": "168838",
+      "id": "90978",
+      "name": "North Star Carbon Capture and Storage Project",
+      "label": "Notice of Intent to Make a Determination - Start of Public Comment Period",
+      "end": "2027-01-23",
+      "region": [
+        "SK"
+      ]
+    },
+    {
       "document": "153280",
       "id": "86018",
       "name": "Weirs rehabilitation in the Lac Saint-Pierre archipelago",
@@ -596,5 +657,5 @@
       ]
     }
   ],
-  "notice_count": 56
+  "notice_count": 62
 }
