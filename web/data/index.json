@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T17:25:47Z",
+  "checked_at": "2026-12-25T12:44:39Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "de3f96850efd14a9c0c79bb0b59440323d5f596edb6ea3a3b39fe28e951a1bd9"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "e31f5f5dcb5d1a26726ecd6ae558f25f46d368e4edc9e23499f1297ea1e7620a"
   },
   "regions": {
     "AB": "Alberta",
@@ -35,36 +35,6 @@
     "OC": "Outside Canada"
   },
   "notices": [
-    {
-      "document": "167767",
-      "id": "90739",
-      "name": "Perimeter Fence Repairs at 22 Wing North Bay",
-      "label": "Public Comment Period on Intent to Make a Determination",
-      "end": "2026-12-24",
-      "region": [
-        "ON"
-      ]
-    },
-    {
-      "document": "168454",
-      "id": "90906",
-      "name": "Repair Building Envelope, Building 108 (B108), 9 Wing Gander",
-      "label": "Public Comment Period on Intent to Make a Determination",
-      "end": "2026-12-24",
-      "region": [
-        "NL"
-      ]
-    },
-    {
-      "document": "168455",
-      "id": "90907",
-      "name": "Construction of a Child and Family Program Centre – Wasoqopa'q First Nation",
-      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
-      "end": "2026-12-24",
-      "region": [
-        "NS"
-      ]
-    },
     {
       "document": "168476",
       "id": "90910",
@@ -476,16 +446,6 @@
       ]
     },
     {
-      "document": "168767",
-      "id": "90960",
-      "name": "CUZD7 Fox Lake Water Treatment Plant & Peace River Raw Water Intake Project",
-      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
-      "end": "2027-01-15",
-      "region": [
-        "AB"
-      ]
-    },
-    {
       "document": "168773",
       "id": "90962",
       "name": "Dianne's Lane Roadway Extension and Residential Subdivision Development in We'koqma'q L'nue'kati First Nation, NS",
@@ -647,6 +607,16 @@
       ]
     },
     {
+      "document": "168767",
+      "id": "90960",
+      "name": "CUZD7 Fox Lake Water Treatment Plant & Peace River Raw Water Intake Project",
+      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
+      "end": "2027-01-25",
+      "region": [
+        "AB"
+      ]
+    },
+    {
       "document": "153280",
       "id": "86018",
       "name": "Weirs rehabilitation in the Lac Saint-Pierre archipelago",
@@ -657,5 +627,5 @@
       ]
     }
   ],
-  "notice_count": 62
+  "notice_count": 59
 }
