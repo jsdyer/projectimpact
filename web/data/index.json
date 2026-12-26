@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T17:22:53Z",
+  "checked_at": "2026-12-26T12:43:33Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "e31f5f5dcb5d1a26726ecd6ae558f25f46d368e4edc9e23499f1297ea1e7620a"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "9d2cd13c8782ec0b1372a7ab952565154f8b1569cd0a453e5e2c4d5b53444191"
   },
   "regions": {
     "AB": "Alberta",
@@ -35,26 +35,6 @@
     "OC": "Outside Canada"
   },
   "notices": [
-    {
-      "document": "168476",
-      "id": "90910",
-      "name": "Tree Clearing Along Airport Approach at Canadian Forces Base (CFB) 22 Wing North Bay, Ontario",
-      "label": "Public Comment Period on Intent to Make a Determination",
-      "end": "2026-12-25",
-      "region": [
-        "ON"
-      ]
-    },
-    {
-      "document": "168490",
-      "id": "90912",
-      "name": "Pigeon Lake - XPlore UBF Fiber Optic",
-      "label": "Notice of Intent to Make a Determination – Start of Public Comment Period",
-      "end": "2026-12-25",
-      "region": [
-        "AB"
-      ]
-    },
     {
       "document": "168497",
       "id": "90915",
@@ -627,5 +607,5 @@
       ]
     }
   ],
-  "notice_count": 59
+  "notice_count": 57
 }
