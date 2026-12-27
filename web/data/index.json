@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T16:37:48Z",
+  "checked_at": "2026-12-27T12:44:07Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "9d2cd13c8782ec0b1372a7ab952565154f8b1569cd0a453e5e2c4d5b53444191"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "33e03ec052d0b0a037c6f8033f03b3f7a0a550d2ebe919668dfa7b7c35f94452"
   },
   "regions": {
     "AB": "Alberta",
@@ -35,16 +35,6 @@
     "OC": "Outside Canada"
   },
   "notices": [
-    {
-      "document": "168497",
-      "id": "90915",
-      "name": "ATCO Cold Lake First Nation Realignment and Reconductoring Phase 1",
-      "label": "ATCO Cold Lake Realignment and Reconductoring Phase 1 Project – Public Comments Invited",
-      "end": "2026-12-26",
-      "region": [
-        "AB"
-      ]
-    },
     {
       "document": "168646",
       "id": "90942",
@@ -607,5 +597,5 @@
       ]
     }
   ],
-  "notice_count": 57
+  "notice_count": 56
 }
