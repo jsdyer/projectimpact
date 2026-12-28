@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T17:05:07Z",
+  "checked_at": "2026-12-28T12:45:20Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "33e03ec052d0b0a037c6f8033f03b3f7a0a550d2ebe919668dfa7b7c35f94452"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "8cf3c29cb03dc6092d33d759fad9666f67c22cf1f1480d598611d6248ea30b6c"
   },
   "regions": {
     "AB": "Alberta",
@@ -35,36 +35,6 @@
     "OC": "Outside Canada"
   },
   "notices": [
-    {
-      "document": "168646",
-      "id": "90942",
-      "name": "New Category 2 Training Accommodations Building at 19 Wing Comox, BC",
-      "label": "Public Comment Period on Intent to Make a Determination",
-      "end": "2026-12-27",
-      "region": [
-        "BC"
-      ]
-    },
-    {
-      "document": "168791",
-      "id": "90965",
-      "name": "Energy efficiency services market – Montreal Canadian Forces Base (CFB)",
-      "label": "Public Comment Period on Intent to Make a Determination",
-      "end": "2026-12-27",
-      "region": [
-        "QC"
-      ]
-    },
-    {
-      "document": "168810",
-      "id": "90968",
-      "name": "Construction of Five Accommodation Buildings (7 to 11) at Saint-Jean Garrison",
-      "label": "Public Comment Period on Intent to Make a Determination",
-      "end": "2026-12-27",
-      "region": [
-        "QC"
-      ]
-    },
     {
       "document": "168671",
       "id": "90945",
@@ -597,5 +567,5 @@
       ]
     }
   ],
-  "notice_count": 56
+  "notice_count": 53
 }
