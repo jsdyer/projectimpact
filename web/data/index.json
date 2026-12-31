@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T12:46:42Z",
+  "checked_at": "2026-12-31T18:05:30Z",
   "count": 6600,
   "counts": {
     "In progress": 1173,
@@ -16,7 +16,7 @@
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "97166fae2b1eaa0f6d894a6f9fc1827c6c46a5d3e02c1b85b1686b3f8e508aef",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&returnIdsOnly=true&f=json": "23aea9287467501573cc605e5dff48e40f09f3d81a51a4dad0057c27d7550b10",
     "https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer/2/query?where=1%3D1&outFields=%2A&returnGeometry=false&f=json": "f600fa0b25338805805d3b9994385ea10aca8d02c0bbcca6087cd9afaa343847",
-    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "0d98d3ef553291a2c93e41424dfbf983a5ff22995354071852c409e53436a58d"
+    "https://iaac-aeic.gc.ca/050/evaluations/participation/comment?culture=en-CA": "dba8623e2c02cd8c20745390f56ce1e2f7c839a7d4ec7c0f915d55c112b272d9"
   },
   "regions": {
     "AB": "Alberta",
@@ -537,6 +537,16 @@
       ]
     },
     {
+      "document": "168867",
+      "id": "90986",
+      "name": "Redevelopment – Saint-Jean-des-Piles Visitor Reception Area",
+      "label": "New project being assessed by Parks Canada – Public comments invited from December 31, 2026 to January 30, 2027",
+      "end": "2027-01-30",
+      "region": [
+        "QC"
+      ]
+    },
+    {
       "document": "153280",
       "id": "86018",
       "name": "Weirs rehabilitation in the Lac Saint-Pierre archipelago",
@@ -547,5 +557,5 @@
       ]
     }
   ],
-  "notice_count": 51
+  "notice_count": 52
 }
